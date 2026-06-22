@@ -43,8 +43,8 @@ export default defineConfig({
     nav: [
       { text: 'Projects', link: '/projects/', activeMatch: '/projects/' },
       { text: 'RISC-V', link: '/risc-v/', activeMatch: '/risc-v/' },
-      { text: 'Tesserae Venus', link: '/tesserae-venus/', activeMatch: '/tesserae-venus/' },
-      { text: 'LYSZT', link: 'https://joaoluisalmeidasantos.com' },
+      { text: 'Lux Simulator', link: 'https://lyszt.net/en/lux' },
+      { text: 'LYSZT', link: 'https://lyszt.net' },
     ],
     socialLinks: [
       {

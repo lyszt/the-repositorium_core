@@ -7,7 +7,7 @@ description: "A multilingual, in-browser RISC-V assembly simulator and learning 
 
 **Tesserae Venus is a RISC-V assembly simulator that runs entirely in your browser.** Write assembly, run it, step through it one instruction at a time, watch every register and memory cell change — no toolchain, no installation, no account.
 
-> **Open the live simulator → [joaoluisalmeidasantos.com/en/toolkit/tesserae-venus-simulator](https://joaoluisalmeidasantos.com/en/toolkit/tesserae-venus-simulator)**
+> **Open the live simulator → [lyszt.net/en/toolkit/tesserae-venus-simulator](https://lyszt.net/en/toolkit/tesserae-venus-simulator)**
 
 It is built directly into the [Tesserae](https://github.com/lyszt/lyszt_tesserae_core) platform as one of its toolkit tools. The name is a nod to [Venus](https://github.com/kvakil/venus), Keyhan Vakil's original educational RISC-V simulator — Tesserae Venus is a from-scratch successor wrapped in a redesigned IDE, with a built-in lesson track and a reference that speak many languages.
 
