@@ -19,7 +19,6 @@ function GoogleTranslate() {
         {
           pageLanguage: 'en',
           includedLanguages: 'en,pt,es,fr,de,it,ja,ko,zh-CN,ru,ar',
-          layout: (window as any).google.translate.TranslateElement.InlineLayout.SIMPLE,
           autoDisplay: false,
         },
         'google_translate_element'

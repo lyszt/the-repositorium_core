@@ -408,8 +408,16 @@ body:not(.notTopArrived) .rp-nav {
   box-shadow: 0 4px 12px oklch(0 0 0 / 12%);
 }
 
-/* Hide Google branding text */
-.rp-translate-float .goog-te-gadget span {
+/* Hide Google branding text, logo image and links */
+.rp-translate-float .goog-te-gadget span,
+.rp-translate-float .goog-te-gadget img,
+.rp-translate-float .goog-te-gadget a {
+  display: none !important;
+}
+
+/* If Google falls back to the compact "simple" gadget, hide its raw icon
+   and keep only the styled select */
+.rp-translate-float .goog-te-gadget-simple {
   display: none !important;
 }
 
