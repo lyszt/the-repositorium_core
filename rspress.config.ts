@@ -16,7 +16,7 @@ export default defineConfig({
       siteUrl: 'https://repositorium.joaoluisalmeidasantos.com',
     }),
   ],
-  title: 'The Repositorium - Documentation for LYSZT Projects',
+  title: 'The Repositorium',
   description: 'Technical documentation and dev logs for projects built under LYSZT.',
   icon: '/favicon.ico',
   markdown: {
